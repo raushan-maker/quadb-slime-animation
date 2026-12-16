@@ -1,0 +1,360 @@
+{
+  "idle": [
+    {
+      "file": "idle_00.png",
+      "bbox": [
+        46,
+        122,
+        209,
+        223
+      ],
+      "sprite_w": 164,
+      "sprite_h": 102,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "idle_01.png",
+      "bbox": [
+        43,
+        126,
+        212,
+        223
+      ],
+      "sprite_w": 170,
+      "sprite_h": 98,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "idle_02.png",
+      "bbox": [
+        40,
+        128,
+        215,
+        223
+      ],
+      "sprite_w": 176,
+      "sprite_h": 96,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "idle_03.png",
+      "bbox": [
+        45,
+        123,
+        210,
+        223
+      ],
+      "sprite_w": 166,
+      "sprite_h": 101,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "idle_04.png",
+      "bbox": [
+        49,
+        117,
+        206,
+        223
+      ],
+      "sprite_w": 158,
+      "sprite_h": 107,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "idle_05.png",
+      "bbox": [
+        48,
+        119,
+        207,
+        223
+      ],
+      "sprite_w": 160,
+      "sprite_h": 105,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    }
+  ],
+  "jump": [
+    {
+      "file": "jump_00.png",
+      "bbox": [
+        46,
+        122,
+        209,
+        223
+      ],
+      "sprite_w": 164,
+      "sprite_h": 102,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_01.png",
+      "bbox": [
+        33,
+        136,
+        221,
+        223
+      ],
+      "sprite_w": 189,
+      "sprite_h": 88,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_02.png",
+      "bbox": [
+        23,
+        146,
+        232,
+        223
+      ],
+      "sprite_w": 210,
+      "sprite_h": 78,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_03.png",
+      "bbox": [
+        68,
+        88,
+        190,
+        219
+      ],
+      "sprite_w": 123,
+      "sprite_h": 132,
+      "bottom_y": 219,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_04.png",
+      "bbox": [
+        66,
+        75,
+        191,
+        202
+      ],
+      "sprite_w": 126,
+      "sprite_h": 128,
+      "bottom_y": 202,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_05.png",
+      "bbox": [
+        59,
+        71,
+        197,
+        187
+      ],
+      "sprite_w": 139,
+      "sprite_h": 117,
+      "bottom_y": 187,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_06.png",
+      "bbox": [
+        53,
+        73,
+        201,
+        182
+      ],
+      "sprite_w": 149,
+      "sprite_h": 110,
+      "bottom_y": 182,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "jump_07.png",
+      "bbox": [
+        57,
+        74,
+        199,
+        191
+      ],
+      "sprite_w": 143,
+      "sprite_h": 118,
+      "bottom_y": 191,
+      "alpha_min": 0,
+      "alpha_max": 255
+    }
+  ],
+  "landing": [
+    {
+      "file": "landing_00.png",
+      "bbox": [
+        59,
+        90,
+        197,
+        211
+      ],
+      "sprite_w": 139,
+      "sprite_h": 122,
+      "bottom_y": 211,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_01.png",
+      "bbox": [
+        35,
+        134,
+        221,
+        223
+      ],
+      "sprite_w": 187,
+      "sprite_h": 90,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_02.png",
+      "bbox": [
+        18,
+        153,
+        238,
+        223
+      ],
+      "sprite_w": 221,
+      "sprite_h": 71,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_03.png",
+      "bbox": [
+        55,
+        110,
+        200,
+        223
+      ],
+      "sprite_w": 146,
+      "sprite_h": 114,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_04.png",
+      "bbox": [
+        38,
+        131,
+        217,
+        223
+      ],
+      "sprite_w": 180,
+      "sprite_h": 93,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_05.png",
+      "bbox": [
+        48,
+        119,
+        207,
+        223
+      ],
+      "sprite_w": 160,
+      "sprite_h": 105,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "landing_06.png",
+      "bbox": [
+        46,
+        122,
+        209,
+        223
+      ],
+      "sprite_w": 164,
+      "sprite_h": 102,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    }
+  ],
+  "expressions": [
+    {
+      "file": "expressions_00.png",
+      "bbox": [
+        46,
+        122,
+        209,
+        223
+      ],
+      "sprite_w": 164,
+      "sprite_h": 102,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "expressions_01.png",
+      "bbox": [
+        48,
+        118,
+        207,
+        223
+      ],
+      "sprite_w": 160,
+      "sprite_h": 106,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "expressions_02.png",
+      "bbox": [
+        52,
+        114,
+        203,
+        223
+      ],
+      "sprite_w": 152,
+      "sprite_h": 110,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    },
+    {
+      "file": "expressions_03.png",
+      "bbox": [
+        39,
+        130,
+        216,
+        223
+      ],
+      "sprite_w": 178,
+      "sprite_h": 94,
+      "bottom_y": 223,
+      "alpha_min": 0,
+      "alpha_max": 255
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuadB Slime — Sprite Animation Previewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>QuadB Obsidian Slime — Animation Previewer</h1>
+        <p class="subtitle">Engine-ready horizontal PNG sprite strips &bull; 256&times;256 RGBA &bull; Bottom-center pivot (128, 224)</p>
+      </div>
+      <div class="badge-group">
+        <span class="badge">Smooth Rendering</span>
+        <span class="badge badge-accent" id="sheetDimsBadge">1536 &times; 256</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="stage-panel">
+        <div class="stage-toolbar">
+          <div class="anim-tabs" role="tablist" aria-label="Animations">
+            <button class="tab active" data-anim="idle">Idle</button>
+            <button class="tab" data-anim="jump">Jump</button>
+            <button class="tab" data-anim="landing">Landing</button>
+            <button class="tab" data-anim="expressions">Expressions</button>
+          </div>
+          <div class="bg-controls">
+            <label for="bgSelect">Backdrop</label>
+            <select id="bgSelect">
+              <option value="game" selected>Game Slate + Floor</option>
+              <option value="dark">Dark Floor (#080A0F)</option>
+              <option value="light">Light Canvas (#F2F5FA)</option>
+              <option value="checker">Alpha Checkerboard</option>
+            </select>
+            <label class="checkbox-label">
+              <input type="checkbox" id="guidesToggle" checked />
+              Pivot Guides
+            </label>
+          </div>
+        </div>
+
+        <div class="canvas-grid">
+          <div class="canvas-card primary-card">
+            <div class="card-header">
+              <span>Main Preview (256&times;256 Master Scale)</span>
+              <span id="phaseLabel" class="mono">Frame 00</span>
+            </div>
+            <div class="canvas-wrap bg-game" id="mainWrap">
+              <canvas id="mainCanvas" width="384" height="384"></canvas>
+            </div>
+          </div>
+
+          <div class="side-previews">
+            <div class="canvas-card mini-card">
+              <div class="card-header">
+                <span>In-Game 64&times;64</span>
+                <span class="mono">Actual Scale</span>
+              </div>
+              <div class="canvas-wrap mini-wrap bg-game" id="mini64Wrap">
+                <canvas id="mini64Canvas" width="64" height="64"></canvas>
+              </div>
+            </div>
+
+            <div class="canvas-card mini-card">
+              <div class="card-header">
+                <span>In-Game 48&times;48</span>
+                <span class="mono">Actual Scale</span>
+              </div>
+              <div class="canvas-wrap mini-wrap bg-game" id="mini48Wrap">
+                <canvas id="mini48Canvas" width="48" height="48"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="playback-bar">
+          <div class="transport">
+            <button id="prevBtn" title="Previous Frame">&#9664;</button>
+            <button id="playPauseBtn" class="primary">Pause</button>
+            <button id="nextBtn" title="Next Frame">&#9654;</button>
+            <button id="resetBtn" title="Restart Sequence">Restart</button>
+          </div>
+
+          <div class="slider-group">
+            <label for="speedSlider">Speed: <strong id="speedValue">1.00&times;</strong> (<span id="effectiveFps">10</span> FPS)</label>
+            <input id="speedSlider" type="range" min="0.25" max="2.0" step="0.25" value="1.0" />
+          </div>
+
+          <div class="slider-group">
+            <label for="frameScrubber">Frame: <strong id="frameIndexLabel">1 / 6</strong></label>
+            <input id="frameScrubber" type="range" min="0" max="5" step="1" value="0" />
+          </div>
+        </div>
+      </section>
+
+      <aside class="info-panel">
+        <div class="info-card">
+          <h2>Frame &amp; Strip Telemetry</h2>
+          <dl class="meta-list">
+            <div><dt>Animation</dt><dd id="metaAnim">Idle (Breathing)</dd></div>
+            <div><dt>Sprite Strip</dt><dd id="metaFile" class="mono">spritesheets/idle.png</dd></div>
+            <div><dt>Frame Size</dt><dd id="metaFrameSize" class="mono">256 &times; 256 px</dd></div>
+            <div><dt>Sheet Size</dt><dd id="metaSheetSize" class="mono">1536 &times; 256 px</dd></div>
+            <div><dt>Frame Count</dt><dd id="metaCount" class="mono">6</dd></div>
+            <div><dt>Base FPS</dt><dd id="metaFps" class="mono">10 FPS</dd></div>
+            <div><dt>Playback</dt><dd id="metaLoop" class="mono">Seamless Loop</dd></div>
+            <div><dt>Ground Pivot</dt><dd class="mono">(128, 224) [0.5, 0.875]</dd></div>
+            <div><dt>Render Mode</dt><dd class="mono">Smooth (Bilinear/High)</dd></div>
+          </dl>
+        </div>
+
+        <div class="info-card">
+          <h2>Loaded Sprite Strip</h2>
+          <div class="strip-preview-wrap">
+            <img id="stripThumb" src="../spritesheets/idle.png" alt="Active Sprite Strip" />
+          </div>
+          <p class="hint">Click tabs above to switch between exported horizontal RGBA strips.</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

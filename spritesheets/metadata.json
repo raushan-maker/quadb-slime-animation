@@ -1,0 +1,96 @@
+{
+  "character": "QuadB Obsidian Slime",
+  "pivot": {
+    "x": 128,
+    "y": 224,
+    "normalized_x": 0.5,
+    "normalized_y": 0.875
+  },
+  "animations": {
+    "expressions": {
+      "label": "Expressions (Neutral/Happy/Surprised/Angry)",
+      "spritesheet": "spritesheets/expressions.png",
+      "fps": 2,
+      "loop": true,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frame_count": 4,
+      "sheet_width": 1024,
+      "sheet_height": 256,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "frames": [
+        "expressions_00.png",
+        "expressions_01.png",
+        "expressions_02.png",
+        "expressions_03.png"
+      ]
+    },
+    "idle": {
+      "label": "Idle (Breathing)",
+      "spritesheet": "spritesheets/idle.png",
+      "fps": 10,
+      "loop": true,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frame_count": 6,
+      "sheet_width": 1536,
+      "sheet_height": 256,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "frames": [
+        "idle_00.png",
+        "idle_01.png",
+        "idle_02.png",
+        "idle_03.png",
+        "idle_04.png",
+        "idle_05.png"
+      ]
+    },
+    "jump": {
+      "label": "Jump (Launch & Arc)",
+      "spritesheet": "spritesheets/jump.png",
+      "fps": 12,
+      "loop": false,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frame_count": 8,
+      "sheet_width": 2048,
+      "sheet_height": 256,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "frames": [
+        "jump_00.png",
+        "jump_01.png",
+        "jump_02.png",
+        "jump_03.png",
+        "jump_04.png",
+        "jump_05.png",
+        "jump_06.png",
+        "jump_07.png"
+      ]
+    },
+    "landing": {
+      "label": "Landing (Impact & Recover)",
+      "spritesheet": "spritesheets/landing.png",
+      "fps": 14,
+      "loop": false,
+      "frame_width": 256,
+      "frame_height": 256,
+      "frame_count": 7,
+      "sheet_width": 1792,
+      "sheet_height": 256,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "frames": [
+        "landing_00.png",
+        "landing_01.png",
+        "landing_02.png",
+        "landing_03.png",
+        "landing_04.png",
+        "landing_05.png",
+        "landing_06.png"
+      ]
+    }
+  }
+}
